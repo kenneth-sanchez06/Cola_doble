@@ -21,7 +21,7 @@ Implementación genérica de una cola doble en Java respaldada por una lista dob
 
 ## Ejecución
 - Clona o descarga el repositorio.
-- ColocaColoca EjecutaWAV.java y GeneraWAV.java dentro de una carpeta llamada generaWav.
+- Coloca un archivo main dentro de la misma carpeta.
 
 ## Autor
 Angel Kenneth Sánchez Sandoval
